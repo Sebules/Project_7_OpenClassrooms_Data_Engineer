@@ -2,3 +2,4 @@ ressources/
 .ipynb_checkpoints/
 __pycache__/
 donnees/
+.msi
