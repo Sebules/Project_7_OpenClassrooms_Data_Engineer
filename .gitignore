@@ -2,4 +2,7 @@ ressources/
 .ipynb_checkpoints/
 __pycache__/
 donnees/
-.msi
+*.msi
+_data/
+*.zip
+mongodb-database-tools-windows-x86_64-100.17.0/
